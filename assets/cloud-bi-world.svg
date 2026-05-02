@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 450 310" role="img" aria-labelledby="title desc" shape-rendering="crispEdges">
+  <title id="title">Cloud BI world</title>
+  <desc id="desc">Pixel art showing cloud BI dashboards, data pipelines, global regions, and database storage.</desc>
+  <rect width="450" height="310" fill="#9ee5ff"/>
+  <rect x="0" y="246" width="450" height="64" fill="#33a852"/>
+  <rect x="0" y="278" width="450" height="32" fill="#c94d36"/>
+  <path d="M48 80h46V60h34V42h72v18h36v20h48v44H48z" fill="#ffffff" stroke="#16213a" stroke-width="6"/>
+  <path d="M266 116h38V96h26V82h54v14h26v20h34v36H266z" fill="#ffffff" stroke="#16213a" stroke-width="6"/>
+
+  <rect x="60" y="146" width="118" height="82" fill="#fffdf2" stroke="#16213a" stroke-width="6"/>
+  <rect x="72" y="160" width="94" height="14" fill="#1d64d8"/>
+  <rect x="72" y="186" width="18" height="26" fill="#33a852"/>
+  <rect x="98" y="176" width="18" height="36" fill="#ffd34d"/>
+  <rect x="124" y="194" width="18" height="18" fill="#f04f45"/>
+  <rect x="150" y="168" width="8" height="44" fill="#604ac7"/>
+
+  <rect x="232" y="144" width="136" height="84" fill="#16213a" stroke="#16213a" stroke-width="6"/>
+  <rect x="244" y="156" width="112" height="60" fill="#fffdf2"/>
+  <rect x="254" y="166" width="44" height="8" fill="#33a852"/>
+  <rect x="254" y="182" width="86" height="8" fill="#1d64d8"/>
+  <rect x="254" y="198" width="66" height="8" fill="#ffd34d"/>
+  <rect x="326" y="166" width="18" height="40" fill="#f04f45"/>
+
+  <rect x="182" y="204" width="34" height="44" fill="#e7eef8" stroke="#16213a" stroke-width="6"/>
+  <rect x="188" y="194" width="22" height="14" fill="#e7eef8" stroke="#16213a" stroke-width="6"/>
+  <rect x="188" y="218" width="22" height="6" fill="#1d64d8"/>
+  <rect x="188" y="232" width="22" height="6" fill="#33a852"/>
+
+  <rect x="384" y="202" width="28" height="46" fill="#1f9d55" stroke="#16213a" stroke-width="6"/>
+  <rect x="374" y="192" width="48" height="18" fill="#1f9d55" stroke="#16213a" stroke-width="6"/>
+
+  <rect x="206" y="112" width="20" height="20" fill="#ffd34d" stroke="#16213a" stroke-width="4"/>
+  <rect x="216" y="122" width="50" height="6" fill="#16213a"/>
+  <rect x="154" y="122" width="56" height="6" fill="#16213a"/>
+  <rect x="300" y="126" width="6" height="22" fill="#16213a"/>
+  <rect x="196" y="222" width="42" height="6" fill="#16213a"/>
+
+  <rect x="36" y="248" width="34" height="30" fill="#ffd34d" stroke="#16213a" stroke-width="4"/>
+  <rect x="80" y="248" width="34" height="30" fill="#c94d36" stroke="#16213a" stroke-width="4"/>
+  <rect x="124" y="248" width="34" height="30" fill="#ffd34d" stroke="#16213a" stroke-width="4"/>
+  <rect x="312" y="248" width="34" height="30" fill="#c94d36" stroke="#16213a" stroke-width="4"/>
+  <rect x="356" y="248" width="34" height="30" fill="#ffd34d" stroke="#16213a" stroke-width="4"/>
+</svg>

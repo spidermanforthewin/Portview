@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Neel R. Lakum - Senior QA Engineer, SDET, Developer, Team Lead, Automation and Cloud QA portfolio.">
+  <title>Neel R. Lakum | Pixel Engineer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar" aria-label="Primary navigation">
+    <a class="brand" href="#home" aria-label="Neel R. Lakum home">
+      <span class="brand-mark" aria-hidden="true">NL</span>
+      <span>Pixel Engineer</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Portfolio sections">
+      <a href="#skills">Power-Ups</a>
+      <a href="#experience">Castle</a>
+      <a href="#projects">Quests</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="hud" aria-label="Portfolio status">
+      <span>WORLD 1-1</span>
+      <span class="coin-hud"><span class="coin-dot" aria-hidden="true"></span><span id="coinCount">000</span></span>
+      <button class="icon-button" id="starMode" type="button" aria-label="Toggle star mode" title="Toggle star mode">
+        <span class="star-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="heroTitle">
+      <div class="sky-grid" aria-hidden="true">
+        <span class="cloud cloud-one"></span>
+        <span class="cloud cloud-two"></span>
+        <span class="cloud cloud-three"></span>
+        <span class="coin-float coin-a"></span>
+        <span class="coin-float coin-b"></span>
+        <span class="coin-float coin-c"></span>
+      </div>
+
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Senior QA Engineer | SDET | Developer | Team Lead</p>
+        <h1 id="heroTitle">Neel R. Lakum</h1>
+        <p class="hero-lede">
+          I build reliable test strategy, automation, observability, and product code for cloud BI platforms, turning tricky releases into clean launches.
+        </p>
+        <div class="hero-actions" aria-label="Primary actions">
+          <a class="pixel-button primary" href="#projects">View Quests</a>
+          <a class="pixel-button" href="assets/neel-lakum-resume.pdf" download>Download Resume</a>
+        </div>
+        <div class="hero-meta" aria-label="Quick profile facts">
+          <span>Ahmedabad, India</span>
+          <span>3+ years</span>
+          <span>Infor Birst</span>
+          <span>.NET + C#</span>
+        </div>
+      </div>
+
+      <div class="hero-stage reveal" aria-label="Pixel portrait scene">
+        <img class="hero-avatar" src="assets/pixel-avatar.svg" alt="Pixel portrait of Neel as a QA engineer holding a laptop">
+        <button class="question-block" id="secretBlock" type="button" aria-label="Reveal bonus fact">?</button>
+        <p class="bonus-fact" id="bonusFact" aria-live="polite">100K+ YouTube views unlocked.</p>
+      </div>
+
+      <div class="ground" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </section>
+
+    <section class="level-band intro" aria-labelledby="summaryTitle">
+      <div class="section-shell two-column">
+        <div class="level-copy reveal">
+          <p class="level-label">Quest Log</p>
+          <h2 id="summaryTitle">Quality, development, and team ownership for cloud BI at scale.</h2>
+          <p>
+            Senior QA Engineer with hands-on ownership across multi-region cloud deployments, test strategy, regression engineering, CI/CD reliability, and observability pipelines for Infor Birst.
+          </p>
+          <p>
+            Now also contributing as a developer and team lead inside Infor Birst, working with .NET and C# code while guiding execution, reviews, delivery coordination, and quality-first engineering habits.
+          </p>
+          <div class="power-strip" aria-label="Current role highlights">
+            <span>Developer Switch</span>
+            <span>Team Lead Mode</span>
+            <span>.NET Workflows</span>
+            <span>C# Codebase</span>
+          </div>
+          <p>
+            The toolkit spans Selenium, REST Assured, TestNG, JUnit, Postman, Pytest, Grafana, Sumo Logic, Splunk, AWS, Docker, Kubernetes, GitLab CI/CD, Java, Python, JavaScript, SQL, .NET, React, Node.js, and modern AI-assisted development workflows.
+          </p>
+        </div>
+        <div class="image-frame reveal">
+          <img src="assets/cloud-bi-world.svg" alt="Pixel cloud BI world with databases, charts, and global regions">
+        </div>
+      </div>
+    </section>
+
+    <section class="level-band skills" id="skills" aria-labelledby="skillsTitle">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <p class="level-label">Power-Ups</p>
+          <h2 id="skillsTitle">Skills collected along the way.</h2>
+        </div>
+
+        <div class="skill-grid" aria-label="Core skills">
+          <article class="skill-card reveal" data-coin>
+            <h3>QA & Testing</h3>
+            <p>Manual, automation, regression, smoke, performance, load, API, integration, E2E, test planning, defect management, RCA, SDLC, STLC, Agile, Scrum.</p>
+          </article>
+          <article class="skill-card reveal" data-coin>
+            <h3>Automation</h3>
+            <p>Selenium, TestNG, JUnit, REST Assured, Postman, Pytest, automation framework design, script refactoring, CI/CD pipeline testing.</p>
+          </article>
+          <article class="skill-card reveal" data-coin>
+            <h3>Observability</h3>
+            <p>Grafana, Sumo Logic, Splunk, telemetry dashboards, log analysis, health checks, performance baselines, CPU and memory profiling.</p>
+          </article>
+          <article class="skill-card reveal" data-coin>
+            <h3>Cloud & DevOps</h3>
+            <p>AWS, Docker, Kubernetes, GitLab CI/CD, Jenkins, Linux, Windows Server, deployment validation, capacity management.</p>
+          </article>
+          <article class="skill-card reveal" data-coin>
+            <h3>Programming</h3>
+            <p>Java, Python, JavaScript, C++, SQL, .NET, C#, MySQL, MongoDB, HTML5, CSS3, ReactJS, Node.js, Django, Flutter/Dart, ThreeJS.</p>
+          </article>
+          <article class="skill-card reveal" data-coin>
+            <h3>BI & AI Tools</h3>
+            <p>Infor Birst, cloud BI, ETL, dashboards, reporting, OLAP, Kiro AI IDE, LLM-assisted code generation, prompt engineering, GitHub Copilot.</p>
+          </article>
+          <article class="skill-card reveal featured-skill" data-coin>
+            <h3>Developer & Team Lead</h3>
+            <p>Contributing to Infor Birst product code, supporting .NET and C# work, coordinating team execution, mentoring peers, and keeping delivery aligned with quality signals.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="level-band experience" id="experience" aria-labelledby="experienceTitle">
+      <div class="section-shell two-column flipped">
+        <div class="image-frame reveal">
+          <img src="assets/observability-dashboard.svg" alt="Pixel observability dashboard with charts, logs, and health checks">
+        </div>
+
+        <div class="level-copy reveal">
+          <p class="level-label">Main Castle</p>
+          <h2 id="experienceTitle">Professional experience.</h2>
+
+          <article class="timeline-card">
+            <div class="timeline-top">
+              <h3>Infor (Birst)</h3>
+              <span>2022 - Present</span>
+            </div>
+            <p class="role">Senior QA Engineer / SDET / Developer & Team Lead - Ahmedabad, India</p>
+            <ul>
+              <li>Own region-specific test plans across functional, regression, and post-deployment validation for multi-tenant cloud environments.</li>
+              <li>Contribute as a developer on Infor Birst, working with .NET and C# code while connecting implementation decisions back to platform quality.</li>
+              <li>Act as team lead for execution flow, review readiness, coordination, mentoring, and release confidence across QA and development work.</li>
+              <li>Expanded automation in GitLab pipelines and improved reliability by triaging flaky tests and infrastructure failures.</li>
+              <li>Built Sumo Logic dashboards, created Splunk visibility, and monitor Grafana CPU/memory baselines for migration performance.</li>
+              <li>Deliver daily health-check reporting, defect metrics, utility validation, documentation, mentorship, and AI-assisted QA workflows.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-card">
+            <div class="timeline-top">
+              <h3>Baroda Web</h3>
+              <span>2 months</span>
+            </div>
+            <p class="role">Software Development Intern - Vadodara, India</p>
+            <ul>
+              <li>Built the Ads Management component for a Virtual Ads Management System using the MERN stack.</li>
+              <li>Designed the MongoDB model, ReactJS front end, routing integration, logos, and UI assets.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="level-band quests" id="projects" aria-labelledby="projectsTitle">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <p class="level-label">Boss Levels</p>
+          <h2 id="projectsTitle">Projects and contributions.</h2>
+        </div>
+
+        <div class="quest-layout">
+          <div class="quest-image image-frame reveal">
+            <img src="assets/automation-pipeline.svg" alt="Pixel automation pipeline with checks, CI blocks, and a captured bug">
+          </div>
+
+          <div class="quest-grid">
+            <article class="quest-card reveal" data-coin>
+              <span class="quest-tag">Cloud QA</span>
+              <h3>Multi-Region Platform Migration</h3>
+              <p>End-to-end QA ownership for OS-level migration across global cloud regions, delivered with zero critical production regressions.</p>
+            </article>
+            <article class="quest-card reveal" data-coin>
+              <span class="quest-tag">Dev Lead</span>
+              <h3>.NET & C# Product Work</h3>
+              <p>Developer and team lead contributions inside Infor Birst, pairing product code changes with testability, review quality, and release confidence.</p>
+            </article>
+            <article class="quest-card reveal" data-coin>
+              <span class="quest-tag">Observability</span>
+              <h3>Dashboards & Health Checks</h3>
+              <p>Dashboards and telemetry reviews for extraction, publishing, processing, CPU, memory, logs, and post-deployment service health.</p>
+            </article>
+            <article class="quest-card reveal" data-coin>
+              <span class="quest-tag">Personal Builds</span>
+              <h3>Web Experiments</h3>
+              <p>Spotify clone, ThreeJS browser game, notepad PWA, coaching institute management system, and portfolio demos.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="level-band inventory" aria-labelledby="inventoryTitle">
+      <div class="section-shell two-column">
+        <div class="level-copy reveal">
+          <p class="level-label">Inventory</p>
+          <h2 id="inventoryTitle">Education, badges, and side quests.</h2>
+          <div class="inventory-grid">
+            <article>
+              <h3>Education</h3>
+              <p>Pandit Deendayal Energy University, B.Tech in Information and Communication Technology, CGPA 9.19/10.</p>
+            </article>
+            <article>
+              <h3>Certifications</h3>
+              <p>HackerRank SQL Intermediate, NPTEL Silver Medal in The Joy of Computing Using Python.</p>
+            </article>
+            <article>
+              <h3>Achievements</h3>
+              <p>State-level champion in cultural singing and consistently recognized for QA ownership and proactive quality mindset.</p>
+            </article>
+            <article>
+              <h3>Interests</h3>
+              <p>Content creation, FPS gaming, GTA RP, vlogging, and exploring emerging AI developer tools.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="image-frame reveal">
+          <img src="assets/project-cartridges.svg" alt="Pixel game cartridges representing Neel's personal projects">
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-zone" id="contact" aria-labelledby="contactTitle">
+      <div class="contact-shell reveal">
+        <p class="level-label">Final Pipe</p>
+        <h2 id="contactTitle">Ready for the next level?</h2>
+        <p>For QA leadership, automation, cloud migration validation, dashboards, or AI-assisted test design, Neel is ready to jump in.</p>
+        <div class="contact-actions">
+          <a class="pixel-button primary" href="mailto:codeblue9226@gmail.com">Email Neel</a>
+          <a class="pixel-button" href="https://www.linkedin.com/in/neel-lakum-5ab48a152/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a class="pixel-button" href="tel:+917041440704">Call</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

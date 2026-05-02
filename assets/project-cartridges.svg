@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 450 310" role="img" aria-labelledby="title desc" shape-rendering="crispEdges">
+  <title id="title">Project cartridges</title>
+  <desc id="desc">Pixel game cartridges for Spotify clone, ThreeJS game, notepad PWA, and portfolio projects.</desc>
+  <rect width="450" height="310" fill="#f3efff"/>
+  <rect x="0" y="248" width="450" height="62" fill="#33a852"/>
+  <rect x="0" y="280" width="450" height="30" fill="#c94d36"/>
+
+  <rect x="38" y="56" width="162" height="86" fill="#fffdf2" stroke="#16213a" stroke-width="6"/>
+  <rect x="54" y="72" width="130" height="20" fill="#1ed760" stroke="#16213a" stroke-width="4"/>
+  <rect x="58" y="106" width="46" height="12" fill="#16213a"/>
+  <rect x="112" y="106" width="58" height="12" fill="#16213a"/>
+  <rect x="70" y="78" width="16" height="8" fill="#fffdf2"/>
+  <rect x="94" y="78" width="16" height="8" fill="#fffdf2"/>
+  <rect x="118" y="78" width="16" height="8" fill="#fffdf2"/>
+
+  <rect x="250" y="56" width="162" height="86" fill="#fffdf2" stroke="#16213a" stroke-width="6"/>
+  <rect x="266" y="72" width="130" height="20" fill="#604ac7" stroke="#16213a" stroke-width="4"/>
+  <rect x="282" y="108" width="24" height="18" fill="#ffd34d"/>
+  <rect x="314" y="100" width="24" height="26" fill="#1d64d8"/>
+  <rect x="346" y="88" width="24" height="38" fill="#f04f45"/>
+
+  <rect x="38" y="166" width="162" height="86" fill="#fffdf2" stroke="#16213a" stroke-width="6"/>
+  <rect x="54" y="182" width="130" height="20" fill="#1d64d8" stroke="#16213a" stroke-width="4"/>
+  <rect x="66" y="216" width="92" height="8" fill="#33415c"/>
+  <rect x="66" y="232" width="74" height="8" fill="#33415c"/>
+  <rect x="160" y="216" width="12" height="24" fill="#ffd34d"/>
+
+  <rect x="250" y="166" width="162" height="86" fill="#fffdf2" stroke="#16213a" stroke-width="6"/>
+  <rect x="266" y="182" width="130" height="20" fill="#f04f45" stroke="#16213a" stroke-width="4"/>
+  <rect x="284" y="218" width="84" height="10" fill="#33a852"/>
+  <rect x="284" y="234" width="54" height="10" fill="#ffd34d"/>
+  <rect x="374" y="216" width="14" height="26" fill="#16213a"/>
+
+  <rect x="72" y="38" width="26" height="18" fill="#ffd34d" stroke="#16213a" stroke-width="4"/>
+  <rect x="328" y="38" width="26" height="18" fill="#ffd34d" stroke="#16213a" stroke-width="4"/>
+  <rect x="72" y="252" width="26" height="18" fill="#ffd34d" stroke="#16213a" stroke-width="4"/>
+  <rect x="328" y="252" width="26" height="18" fill="#ffd34d" stroke="#16213a" stroke-width="4"/>
+</svg>
